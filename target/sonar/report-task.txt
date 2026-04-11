@@ -1,0 +1,6 @@
+projectKey=timesheet
+serverUrl=http://localhost:9000
+serverVersion=26.4.0.121862
+dashboardUrl=http://localhost:9000/dashboard?id=timesheet
+ceTaskId=afb78a6e-e83f-4421-973b-6b4c4d7f7dda
+ceTaskUrl=http://localhost:9000/api/ce/task?id=afb78a6e-e83f-4421-973b-6b4c4d7f7dda
